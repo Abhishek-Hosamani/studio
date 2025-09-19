@@ -1,3 +1,41 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "action-1",
+      "description": "Explosion in a city at night",
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "imageHint": "action movie"
+    },
+    {
+      "id": "comedy-1",
+      "description": "A person slipping on a banana peel",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "funny comedy"
+    },
+    {
+      "id": "drama-1",
+      "description": "A person looking out a window on a rainy day",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "dramatic scene"
+    },
+    {
+      "id": "sci-fi-1",
+      "description": "A futuristic city with flying cars",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "sci-fi city"
+    },
+    {
+      "id": "romance-1",
+      "description": "A couple holding hands at sunset",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "romantic couple"
+    },
+    {
+      "id": "hero-1",
+      "description": "A movie theater with an audience",
+      "imageUrl": "https://picsum.photos/seed/hero1/1200/600",
+      "imageHint": "movie theater"
+    }
+  ]
 }
